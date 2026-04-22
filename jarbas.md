@@ -15,7 +15,7 @@ Este comando cria um link curto para a tela de login do módulo custom-login.
 
 Este comando só funciona se você tiver configurado um domínio customizado no seu servidor e instalado o Caddy como proxy reverso.
 
-Se você ainda não fez isso, execute:
+**Se você ainda não fez isso, execute:**
 
 ```bash
 ./jarbas caddy instalar
