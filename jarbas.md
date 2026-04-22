@@ -1,5 +1,10 @@
 # Custom Login - Link Curto
 
+> **Antes de começar:** certifique-se de estar com a versão mais recente do Jarbas executando:
+> ```bash
+> ./jarbas update
+> ```
+
 Este comando cria um link curto para a tela de login do módulo custom-login.
 
 **Exemplo:** `https://seudominio.com/login`
