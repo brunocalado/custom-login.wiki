@@ -42,8 +42,8 @@ Use this format when you want a tall, vertical image that fills the screen heigh
 To reference the correct format for your images:
 
 1. **Check the template files** included in the module:
-   - `template-1-1.jpg` – Use this as a reference for 1:1 square images
-   - Template 9:16 files – Use these as references for vertical images
+   - [template-1-1.jpg](docs/template-1-1.jpg) – Use this as a reference for 1:1 square images
+   - [template-1-1.jpg](docs/template-9-16.jpg) – Use these as references for vertical images
 
 2. **Match your images** to the exact dimensions of the template you choose
 
