@@ -95,6 +95,10 @@ bash patch-html-hosting-for-linux.sh
 
 Todos os scripts seguem o mesmo fluxo:
 
+0. **Verificam se o patch já foi aplicado.** Se sim, o script informa isso imediatamente (antes do aviso de segurança) e oferece duas opções:
+   - **cancel** — sair sem fazer alterações (padrão; pressione Enter ou digite qualquer coisa que não seja `restore`)
+   - **restore** — copiar o backup `.bak` sobre o `express.mjs` e sair
+   Se o arquivo de backup não existir, o script avisa que a restauração automática não é possível.
 1. Exibem o aviso de segurança oficial do Foundry e explicam o risco.
 2. Pedem confirmação — você deve digitar `yes` para continuar.
 3. Leem a versão do Foundry a partir do `package.json`:
